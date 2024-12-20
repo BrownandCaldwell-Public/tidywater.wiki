@@ -1,8 +1,6 @@
 The functions in tidywater are based on published models found in the following sources and cited in the package documentation: 
 
- 
 
-## Acid‐Base Equilibrium References 
 
 
 
