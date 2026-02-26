@@ -178,7 +178,17 @@ The functions in tidywater are based on published models found in the following 
 
 * U.S. EPA, 2001. Water Treatment Plant Model, Version 2.0, User’s Manual. Boulder, CO. https://www.epa.gov/sites/default/files/2017-03/documents/wtp_model_v._2.0_manual_508.pdf 
 
- 
+## Bromate formation
+
+* Galey, C., Gatel, D., Sohn, J., Amy, G., & Cavard, J. (1997). Modeling bromate formation at the full scale: A comparison of three ozonation plants. In Proceedings of the American Water Works Association Water Quality Technology Conference (WQTC 1997). American Water Works Association.
+
+* Ozekin, K., & Amy, G. L. (1997). Threshold levels for bromate formation in drinking water. Ozone: Science & Engineering, 19(4), 323–337. https://doi.org/10.1080/01919519708547296
+
+* Siddiqui, M., Amy, G., Ozekin, K., Zhai, W., Westerhoff, P. (1994). Alternative strategies for removing bromate. Journal American Water Works Association, 86(10), 81-96. https://doi.org/10.1002/j.1551-8833.1994.tb06263.x
+
+* Song, R., Donohoe, C., Minear, R., Westerhoff, P., Ozekin, K., & Amy, G. (1996). Empirical modeling of bromate formation during ozonation of bromide-containing waters. Water Research, 30(5), 1161–1168. https://doi.org/10.1016/0043-1354(95)00302-9
+
+
 
 
 ## Other References 
