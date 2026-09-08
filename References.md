@@ -178,6 +178,8 @@ The functions in tidywater are based on published models found in the following 
 
 * U.S. EPA, 2001. Water Treatment Plant Model, Version 2.0, User’s Manual. Boulder, CO. https://www.epa.gov/sites/default/files/2017-03/documents/wtp_model_v._2.0_manual_508.pdf 
 
+* Wilder, E., & Korak, J., 2025. Coagulation of Effluent Organic Matter for Water Reuse: Demonstrating and Predicting Carbon Removal. ACS EST Eng. 5 (12): 3489–3505. https://doi.org/10.1021/acsestengg.5c00614
+
 ## Bromate formation
 
 * Galey, C., Gatel, D., Sohn, J., Amy, G., & Cavard, J. (1997). Modeling bromate formation at the full scale: A comparison of three ozonation plants. In Proceedings of the American Water Works Association Water Quality Technology Conference (WQTC 1997). American Water Works Association.
