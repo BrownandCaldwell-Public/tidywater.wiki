@@ -225,6 +225,9 @@ The functions in tidywater are based on published models found in the following 
 ​* Plummer, L. N., & Busenberg, E. (1982). The Solubilities of Calcite Aragonite and Vaterite in CO2-H2O Solutions between 0 and 90 Degrees C, and an Evaluation of the Aqueous Model for the System CaCO3-CO2-H2O. Geochimica et Cosmochimica Acta, 46, 1011–1040. https://doi.org/10.1016/0016-7037(82)90056-4 
 
 
+* Roberts, P. V., & Summers, R. S. (1982). Performance of granular activated carbon for total organic carbon removal. Journal AWWA, 74(2), 113–118. [https://doi.org/10.1002/j.1551-8833.1982.tb04858.x](https://doi.org/10.1002/j.1551-8833.1982.tb04858.x)
+
+
 ​* Ryznar, J. W. (1944). A New Index for Determining Amount of Calcium Carbonate Scale Formed by a Water. Journal AWWA, 36(4), 472–483. https://doi.org/10.1002/j.1551-8833.1944.tb20016.x 
 
 
